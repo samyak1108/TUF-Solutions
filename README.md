@@ -6,18 +6,20 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **1** | 0 | 1 | 0 | `2026-12-26` |
+| **2** | 0 | 2 | 0 | `2026-12-27` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (1)
+### DSA (2)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [40. Insert Interval
 POTD](./DSA/General/insert-interval) | [CPP](./DSA/General/insert-interval/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-26` |
+| 0002 | [72. Meeting Rooms
+POTD](./DSA/General/meeting-rooms) | [CPP](./DSA/General/meeting-rooms/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-27` |
 
 ---
 
