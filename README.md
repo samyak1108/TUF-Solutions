@@ -6,19 +6,20 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **2** | 0 | 2 | 0 | `2026-12-27` |
+| **3** | 0 | 3 | 0 | `2026-12-27` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (2)
+### DSA (3)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [40. Insert Interval
+| 0001 | [137. Group Words by Anagrams](./DSA/Strings/group-words-by-anagrams) | [CPP](./DSA/Strings/group-words-by-anagrams/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-27` |
+| 0002 | [40. Insert Interval
 POTD](./DSA/General/insert-interval) | [CPP](./DSA/General/insert-interval/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-26` |
-| 0002 | [72. Meeting Rooms
+| 0003 | [72. Meeting Rooms
 POTD](./DSA/General/meeting-rooms) | [CPP](./DSA/General/meeting-rooms/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-27` |
 
 ---
