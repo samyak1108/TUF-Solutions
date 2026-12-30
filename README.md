@@ -6,22 +6,24 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **4** | 0 | 4 | 0 | `2026-12-28` |
+| **5** | 0 | 5 | 0 | `2026-12-30` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (4)
+### DSA (5)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [137. Group Words by Anagrams](./DSA/Strings/group-words-by-anagrams) | [CPP](./DSA/Strings/group-words-by-anagrams/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-27` |
-| 0002 | [40. Insert Interval
+| 0001 | [265. Count subarrays with given sum
+POTD](./DSA/Arrays/count-subarrays-with-given-sum) | [CPP](./DSA/Arrays/count-subarrays-with-given-sum/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-30` |
+| 0002 | [137. Group Words by Anagrams](./DSA/Strings/group-words-by-anagrams) | [CPP](./DSA/Strings/group-words-by-anagrams/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-27` |
+| 0003 | [40. Insert Interval
 POTD](./DSA/General/insert-interval) | [CPP](./DSA/General/insert-interval/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-26` |
-| 0003 | [72. Meeting Rooms
+| 0004 | [72. Meeting Rooms
 POTD](./DSA/General/meeting-rooms) | [CPP](./DSA/General/meeting-rooms/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-27` |
-| 0004 | [98. Top K Frequent Elements
+| 0005 | [98. Top K Frequent Elements
 POTD](./DSA/General/top-k-frequent-elements) | [CPP](./DSA/General/top-k-frequent-elements/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-28` |
 
 ---
