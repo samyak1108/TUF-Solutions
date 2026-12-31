@@ -6,27 +6,29 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **7** | 0 | 7 | 0 | `2026-12-31` |
+| **8** | 0 | 8 | 0 | `2026-12-31` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (7)
+### DSA (8)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [265. Count subarrays with given sum
+| 0001 | [393. Binary Subarrays With Sum
+POTD](./DSA/Arrays/binary-subarrays-with-sum) | [CPP](./DSA/Arrays/binary-subarrays-with-sum/solution.cpp) | ⚪ Unspecified | `Binary-Search` | `2026-12-31` |
+| 0002 | [265. Count subarrays with given sum
 POTD](./DSA/Arrays/count-subarrays-with-given-sum) | [CPP](./DSA/Arrays/count-subarrays-with-given-sum/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-30` |
-| 0002 | [137. Group Words by Anagrams](./DSA/Strings/group-words-by-anagrams) | [CPP](./DSA/Strings/group-words-by-anagrams/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-27` |
-| 0003 | [40. Insert Interval
+| 0003 | [137. Group Words by Anagrams](./DSA/Strings/group-words-by-anagrams) | [CPP](./DSA/Strings/group-words-by-anagrams/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-27` |
+| 0004 | [40. Insert Interval
 POTD](./DSA/General/insert-interval) | [CPP](./DSA/General/insert-interval/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-26` |
-| 0004 | [72. Meeting Rooms
+| 0005 | [72. Meeting Rooms
 POTD](./DSA/General/meeting-rooms) | [CPP](./DSA/General/meeting-rooms/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-27` |
-| 0005 | [895. Palindrome Check](./DSA/Strings/palindrome-check) | [CPP](./DSA/Strings/palindrome-check/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-31` |
-| 0006 | [98. Top K Frequent Elements
+| 0006 | [895. Palindrome Check](./DSA/Strings/palindrome-check) | [CPP](./DSA/Strings/palindrome-check/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-31` |
+| 0007 | [98. Top K Frequent Elements
 POTD](./DSA/General/top-k-frequent-elements) | [CPP](./DSA/General/top-k-frequent-elements/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-28` |
-| 0007 | [52. Valid Anagram](./DSA/Strings/valid-anagram) | [CPP](./DSA/Strings/valid-anagram/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-31` |
+| 0008 | [52. Valid Anagram](./DSA/Strings/valid-anagram) | [CPP](./DSA/Strings/valid-anagram/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-31` |
 
 ---
 
