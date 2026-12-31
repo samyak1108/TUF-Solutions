@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **6** | 0 | 6 | 0 | `2026-12-31` |
+| **7** | 0 | 7 | 0 | `2026-12-31` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (6)
+### DSA (7)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -23,9 +23,10 @@ POTD](./DSA/Arrays/count-subarrays-with-given-sum) | [CPP](./DSA/Arrays/count-su
 POTD](./DSA/General/insert-interval) | [CPP](./DSA/General/insert-interval/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-26` |
 | 0004 | [72. Meeting Rooms
 POTD](./DSA/General/meeting-rooms) | [CPP](./DSA/General/meeting-rooms/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-27` |
-| 0005 | [98. Top K Frequent Elements
+| 0005 | [895. Palindrome Check](./DSA/Strings/palindrome-check) | [CPP](./DSA/Strings/palindrome-check/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-31` |
+| 0006 | [98. Top K Frequent Elements
 POTD](./DSA/General/top-k-frequent-elements) | [CPP](./DSA/General/top-k-frequent-elements/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-28` |
-| 0006 | [52. Valid Anagram](./DSA/Strings/valid-anagram) | [CPP](./DSA/Strings/valid-anagram/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-31` |
+| 0007 | [52. Valid Anagram](./DSA/Strings/valid-anagram) | [CPP](./DSA/Strings/valid-anagram/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-31` |
 
 ---
 
