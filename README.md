@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **10** | 0 | 10 | 0 | `2027-01-01` |
+| **11** | 0 | 11 | 0 | `2027-01-01` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (10)
+### DSA (11)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -25,12 +25,13 @@ POTD](./DSA/Arrays/count-subarrays-with-given-sum) | [CPP](./DSA/Arrays/count-su
 POTD](./DSA/General/insert-interval) | [CPP](./DSA/General/insert-interval/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-26` |
 | 0005 | [Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [CPP](./DSA/General/kadane's-algorithm/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-01` |
 | 0006 | [Majority Element-I](./DSA/General/majority-element-i) | [CPP](./DSA/General/majority-element-i/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-01` |
-| 0007 | [72. Meeting Rooms
+| 0007 | [119. Majority Element-II](./DSA/Arrays/majority-element-ii) | [CPP](./DSA/Arrays/majority-element-ii/solution.cpp) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
+| 0008 | [72. Meeting Rooms
 POTD](./DSA/General/meeting-rooms) | [CPP](./DSA/General/meeting-rooms/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-27` |
-| 0008 | [895. Palindrome Check](./DSA/Strings/palindrome-check) | [CPP](./DSA/Strings/palindrome-check/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-31` |
-| 0009 | [98. Top K Frequent Elements
+| 0009 | [895. Palindrome Check](./DSA/Strings/palindrome-check) | [CPP](./DSA/Strings/palindrome-check/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-31` |
+| 0010 | [98. Top K Frequent Elements
 POTD](./DSA/General/top-k-frequent-elements) | [CPP](./DSA/General/top-k-frequent-elements/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-28` |
-| 0010 | [52. Valid Anagram](./DSA/Strings/valid-anagram) | [CPP](./DSA/Strings/valid-anagram/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-31` |
+| 0011 | [52. Valid Anagram](./DSA/Strings/valid-anagram) | [CPP](./DSA/Strings/valid-anagram/solution.cpp) | ⚪ Unspecified | `Strings` | `2026-12-31` |
 
 ---
 
